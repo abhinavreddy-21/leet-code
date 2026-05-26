@@ -15,3 +15,4 @@ var isPalindrome = function(s) {
     }
     return true;
 };
+console.log( [s = "A man, a plan, a canal: Panama"]);
